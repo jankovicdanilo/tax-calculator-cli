@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tax Calculation", "Tax Calculation\Tax Calculation.csproj", "{BFB91D3D-3E17-4022-A289-B89D7DD0CCF2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BFB91D3D-3E17-4022-A289-B89D7DD0CCF2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BFB91D3D-3E17-4022-A289-B89D7DD0CCF2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BFB91D3D-3E17-4022-A289-B89D7DD0CCF2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BFB91D3D-3E17-4022-A289-B89D7DD0CCF2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {83162687-E0D7-47A9-AE6F-D511CE818E4E}
+	EndGlobalSection
+EndGlobal
